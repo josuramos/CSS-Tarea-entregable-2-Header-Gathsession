@@ -1,0 +1,92 @@
+.hero {
+    padding-top: 20px;
+    padding-bottom: 20px;
+    display: flex;
+    justify-content: space-between;
+    min-height: 80vh;
+    position: relative;
+
+    &_content {
+        width: 50%;
+        padding-top: 50px;
+        h1 {
+            font-family: $title-font;
+            font-size: 70px;
+            font-weight: 700;
+            color: $white;
+            margin-bottom: 20px;
+            span {
+                display: block;
+            }
+        }
+    }
+
+    &_description {
+        color: $gray;
+        font-weight: 300;
+        font-size: 20px;
+        margin-bottom: 20px;
+
+        span {
+            display: block;
+        }
+    }
+
+    &_buttons {
+        display: flex;
+        align-items: center;
+        gap: 30px;
+
+        a {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+        a.btn {
+            @include button();
+            padding: 12px 60px;
+            border: none;
+            border-radius: 12px 12px 12px 0;
+        }
+        a:last-child {
+            font-weight: 300;
+            color: white;
+        }
+    }
+
+    
+
+    &_images {
+        width: 50%;
+        position: relative;
+        height: 600px;
+    }
+
+
+    &_img {
+    position: absolute;
+    max-width: 200px;
+    }
+
+
+    &_img--purple { 
+        top: 20px; 
+        left: -60px; 
+    }
+    &_img--blue   { 
+        top: 20px; 
+        left: 170px; 
+    }
+    &_img--yellow { 
+        top: 150px; 
+        left: 400px; 
+    }
+    &_img--red    { 
+        top: 470px; 
+        left: -60px; 
+    }
+    &_img--orange { 
+        top: 250px; 
+        left: 170px; 
+    }
+}

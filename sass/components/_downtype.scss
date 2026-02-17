@@ -1,0 +1,34 @@
+.downtype {
+        display: flex;
+        justify-content: flex-start;
+        margin-top: 10px;
+        font-family: $primary-font;
+        gap: 40px;
+
+        h1, h2, h3, h4, h5, p, li {
+        font-family: inherit;
+        
+    }
+
+    .down_type_item {
+        display: flex;
+        align-items: center; 
+        gap: 16px; 
+        margin-bottom: 100px;
+    }
+
+        span {
+            display: block;
+        }
+
+    &_item_img {
+        width: 50px;
+        height: auto;
+    }
+
+    &_item_title {
+        font-size: 12px;
+        font-weight: 700;
+        color: white;
+    }
+}

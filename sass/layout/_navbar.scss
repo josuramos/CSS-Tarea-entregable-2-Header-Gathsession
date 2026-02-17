@@ -1,0 +1,26 @@
+nav.nav-primary {
+    margin-left: auto;
+    padding-right: 100px;
+    ul {
+        @include reset-list;
+        gap: 50px;
+        a {
+            color: $gray;
+            font-weight: 300;
+            text-decoration: none;
+            &.active, &:hover {
+                color: $white;
+                position: relative;
+                &::before {
+                    content: "";
+                    position: absolute;
+                    height: 2px;
+                    background-color: $pink;
+                    width: 60%;
+                    bottom: -10px;
+                    right: 40%;
+                }
+            }
+        }
+    }
+}

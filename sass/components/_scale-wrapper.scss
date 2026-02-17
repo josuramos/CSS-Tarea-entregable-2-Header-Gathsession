@@ -1,0 +1,6 @@
+.scale-wrapper {
+  transform: scale(0.8);          // ajusta según necesites
+  transform-origin: top left;      // escala desde la esquina superior izquierda
+  width: 125%;                     // compensa la escala horizontal
+  height: 125%;                    // compensa la escala vertical
+}
